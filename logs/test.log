@@ -1,0 +1,7 @@
+2026-03-06 22:03:24 [INFO] Watching: /Users/hh/Library/Mobile Documents/com~apple~CloudDocs/Meeting Notes(txt)
+2026-03-06 22:03:24 [INFO] Notion parent page: 2ceb5922-0286-80a5-9a72-f2f593ed36af
+2026-03-06 22:03:26 [INFO] New file detected: /Users/hh/Library/Mobile Documents/com~apple~CloudDocs/Meeting Notes(txt)/test_sample.txt
+2026-03-06 22:03:28 [INFO] Processing: test_sample.txt
+2026-03-06 22:03:33 [ERROR] Attempt 1 failed: 
+2026-03-06 22:03:38 [ERROR] Attempt 2 failed: 
+2026-03-06 22:03:38 [INFO] Moved to: /Users/hh/Library/Mobile Documents/com~apple~CloudDocs/Meeting Notes(txt)/failed/test_sample.txt
